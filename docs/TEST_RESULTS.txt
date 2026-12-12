@@ -1,0 +1,108 @@
+
+> timhoc-mvp-phase2-group-a@2.2.0 test
+> node --test tests/v22.test.mjs
+
+TAP version 13
+# (node:1052) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 01 public catalog: 130 real sources, no SQLite runtime, 8 courses
+ok 1 - 01 public catalog: 130 real sources, no SQLite runtime, 8 courses
+  ---
+  duration_ms: 338.906394
+  type: 'test'
+  ...
+# Subtest: 02 guest access: search public, private journal/upload/admin blocked
+ok 2 - 02 guest access: search public, private journal/upload/admin blocked
+  ---
+  duration_ms: 21.133362
+  type: 'test'
+  ...
+# Subtest: 03 register: normalized email, password validation, role injection ignored
+ok 3 - 03 register: normalized email, password validation, role injection ignored
+  ---
+  duration_ms: 322.488648
+  type: 'test'
+  ...
+# Subtest: 04 login failure and successful admin login
+ok 4 - 04 login failure and successful admin login
+  ---
+  duration_ms: 186.488336
+  type: 'test'
+  ...
+# Subtest: 05 user-bound journal CRUD, another student and admin cannot read
+ok 5 - 05 user-bound journal CRUD, another student and admin cannot read
+  ---
+  duration_ms: 16.964271
+  type: 'test'
+  ...
+# Subtest: 06 same account on another device sees own journal, logout revokes only that session
+ok 6 - 06 same account on another device sees own journal, logout revokes only that session
+  ---
+  duration_ms: 95.953482
+  type: 'test'
+  ...
+# Subtest: 07 upload pending, tracking, authorization and admin decision
+ok 7 - 07 upload pending, tracking, authorization and admin decision
+  ---
+  duration_ms: 25.575282
+  type: 'test'
+  ...
+# Subtest: 08 review needs login, unique per account, display name comes from account
+ok 8 - 08 review needs login, unique per account, display name comes from account
+  ---
+  duration_ms: 5.63192
+  type: 'test'
+  ...
+# Subtest: 09 roadmap sorting and source links unchanged
+ok 9 - 09 roadmap sorting and source links unchanged
+  ---
+  duration_ms: 12.488412
+  type: 'test'
+  ...
+# Subtest: 10 forgot password: generic response, hashed one-time token, no token in API
+ok 10 - 10 forgot password: generic response, hashed one-time token, no token in API
+  ---
+  duration_ms: 5.438018
+  type: 'test'
+  ...
+# Subtest: 11 password reset invalidates old sessions and old password, token cannot be reused
+ok 11 - 11 password reset invalidates old sessions and old password, token cannot be reused
+  ---
+  duration_ms: 344.968184
+  type: 'test'
+  ...
+# Subtest: 12 CSRF defense and role injection on login ignored
+ok 12 - 12 CSRF defense and role injection on login ignored
+  ---
+  duration_ms: 2.106628
+  type: 'test'
+  ...
+# Subtest: 13 persistence and seed idempotence after restart
+ok 13 - 13 persistence and seed idempotence after restart
+  ---
+  duration_ms: 122.463034
+  type: 'test'
+  ...
+# Subtest: 14 migrate old SQLite journal and prove ownership with original cookie
+ok 14 - 14 migrate old SQLite journal and prove ownership with original cookie
+  ---
+  duration_ms: 238.664272
+  type: 'test'
+  ...
+# Subtest: 15 delete own journal; no other account affected
+ok 15 - 15 delete own journal; no other account affected
+  ---
+  duration_ms: 3.984653
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1831.077461
+
+Mode: explicit test-only document adapter (no real MongoDB or SMTP). Next.js build and browser not run.

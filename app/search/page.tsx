@@ -1,0 +1,2 @@
+import {SearchView} from '@/components/phase2-catalog'
+export default async function Page({searchParams}:{searchParams:Promise<Record<string,string|string[]|undefined>>}){const p=await searchParams;const get=(k:string)=>typeof p[k]==='string'?p[k] as string:'';const raw=Number(get('page'));const page=Number.isSafeInteger(raw)&&raw>0?raw:1;return <SearchView filters={{q:get('q'),major:get('major'),format:get('format'),content:get('content')}} page={page}/>}

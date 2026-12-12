@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "open-html-001",
+    "title": "Cú pháp HTML cơ bản — Basic HTML syntax",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Phần tử, thuộc tính và cấu trúc của trang HTML.",
+    "purpose": "Tạo một trang HTML hợp lệ với phần tử lồng nhau.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo một trang HTML hợp lệ với phần tử lồng nhau."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-html-002",
+    "title": "Siêu dữ liệu trang web — Webpage metadata",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cách sử dụng head, tiêu đề, meta và liên kết tài nguyên.",
+    "purpose": "Khai báo tiêu đề và bộ mã ký tự cho một trang.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Khai báo tiêu đề và bộ mã ký tự cho một trang."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-html-003",
+    "title": "Tiêu đề và đoạn văn — Headings and paragraphs",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Phân cấp tiêu đề và chia nội dung thành đoạn.",
+    "purpose": "Tổ chức văn bản theo cấu trúc có ý nghĩa.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tổ chức văn bản theo cấu trúc có ý nghĩa."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-html-004",
+    "title": "Danh sách HTML — Lists",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Lists",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Danh sách có thứ tự, không thứ tự và danh sách mô tả.",
+    "purpose": "Chọn đúng dạng danh sách cho dữ liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn đúng dạng danh sách cho dữ liệu."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-html-005",
+    "title": "Cấu trúc tài liệu HTML — Structuring documents",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Sử dụng các vùng nội dung và phần tử ngữ nghĩa.",
+    "purpose": "Xây dựng bố cục header, main, nav và footer.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Xây dựng bố cục header, main, nav và footer."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-html-006",
+    "title": "Liên kết HTML — Creating links",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Liên kết tương đối, tuyệt đối và liên kết trong trang.",
+    "purpose": "Tạo điều hướng nội bộ và liên kết tới tài nguyên ngoài.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo điều hướng nội bộ và liên kết tới tài nguyên ngoài."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-html-007",
+    "title": "Hình ảnh HTML — HTML images",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Chèn ảnh và khai báo văn bản thay thế.",
+    "purpose": "Hiển thị ảnh có thuộc tính alt phù hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Hiển thị ảnh có thuộc tính alt phù hợp."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 7
+  },
+  {
+    "id": "open-html-008",
+    "title": "Bảng HTML — HTML table basics",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Hàng, ô và tiêu đề trong bảng dữ liệu.",
+    "purpose": "Biểu diễn một bảng dữ liệu có tiêu đề rõ ràng.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Biểu diễn một bảng dữ liệu có tiêu đề rõ ràng."
+    ],
+    "prerequisites": [
+      "Biết sử dụng trình duyệt và trình soạn thảo."
+    ],
+    "duration": "",
+    "learningOrder": 8
+  },
+  {
+    "id": "open-css-009",
+    "title": "Bộ chọn CSS — Basic CSS selectors",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Bộ chọn kiểu, class và ID dùng để định dạng phần tử.",
+    "purpose": "Áp dụng CSS bằng bộ chọn thích hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Áp dụng CSS bằng bộ chọn thích hợp."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 9
+  },
+  {
+    "id": "open-css-010",
+    "title": "Bộ chọn thuộc tính — Attribute selectors",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Attribute_selectors",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tìm phần tử theo tên và giá trị thuộc tính.",
+    "purpose": "Viết selector để chọn phần tử theo trạng thái thuộc tính.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết selector để chọn phần tử theo trạng thái thuộc tính."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 10
+  },
+  {
+    "id": "open-css-011",
+    "title": "Pseudo-class và pseudo-element",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Pseudo_classes_and_elements",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Định dạng trạng thái tương tác và các phần giả của phần tử.",
+    "purpose": "Sử dụng hover, focus và pseudo-element đúng chỗ.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Sử dụng hover, focus và pseudo-element đúng chỗ."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 11
+  },
+  {
+    "id": "open-css-012",
+    "title": "Bố cục CSS Float",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Floats",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cách float tác động tới dòng văn bản và phần tử lân cận.",
+    "purpose": "Xử lý văn bản bao quanh một ảnh.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Xử lý văn bản bao quanh một ảnh."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 12
+  },
+  {
+    "id": "open-css-013",
+    "title": "Định vị phần tử — CSS Positioning",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khác biệt giữa static, relative, absolute, fixed và sticky.",
+    "purpose": "Đặt một phần tử tại vị trí dự kiến.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Đặt một phần tử tại vị trí dự kiến."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 13
+  },
+  {
+    "id": "open-css-014",
+    "title": "Bố cục Flexbox",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức và căn chỉnh các mục theo một trục.",
+    "purpose": "Tạo hàng và cột linh hoạt cho giao diện.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo hàng và cột linh hoạt cho giao diện."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 14
+  },
+  {
+    "id": "open-css-015",
+    "title": "Bố cục CSS Grid",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Grids",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Hệ thống hàng cột để thiết kế giao diện hai chiều.",
+    "purpose": "Xây dựng lưới thẻ tài liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Xây dựng lưới thẻ tài liệu."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 15
+  },
+  {
+    "id": "open-css-016",
+    "title": "Thiết kế web thích ứng — Responsive design",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Kỹ thuật xây dựng giao diện cho các kích thước màn hình khác nhau.",
+    "purpose": "Điều chỉnh bố cục khi viewport thay đổi.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Điều chỉnh bố cục khi viewport thay đổi."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 16
+  },
+  {
+    "id": "open-css-017",
+    "title": "Truy vấn media — Media queries",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Media_queries",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Điều kiện CSS dựa trên đặc điểm thiết bị và viewport.",
+    "purpose": "Tạo breakpoint cho điện thoại và desktop.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo breakpoint cho điện thoại và desktop."
+    ],
+    "prerequisites": [
+      "HTML cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 17
+  },
+  {
+    "id": "open-js-018",
+    "title": "Biến JavaScript — Variables",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khai báo biến và lưu trữ các kiểu giá trị.",
+    "purpose": "Phân biệt let và const khi viết chương trình.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt let và const khi viết chương trình."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 18
+  },
+  {
+    "id": "open-js-019",
+    "title": "Toán tử và số trong JavaScript",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Math",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Thao tác số học và biểu thức JavaScript.",
+    "purpose": "Viết biểu thức tính toán và so sánh.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết biểu thức tính toán và so sánh."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 19
+  },
+  {
+    "id": "open-js-020",
+    "title": "Chuỗi JavaScript — Strings",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Strings",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khởi tạo và kết hợp chuỗi ký tự.",
+    "purpose": "Tạo nội dung văn bản động.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo nội dung văn bản động."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 20
+  },
+  {
+    "id": "open-js-021",
+    "title": "Mảng JavaScript — Arrays",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Arrays",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức và thao tác danh sách phần tử.",
+    "purpose": "Thêm, đọc và xử lý phần tử trong mảng.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thêm, đọc và xử lý phần tử trong mảng."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 21
+  },
+  {
+    "id": "open-js-022",
+    "title": "Điều kiện JavaScript — Conditionals",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Rẽ nhánh dựa trên biểu thức logic.",
+    "purpose": "Viết if, else và switch.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết if, else và switch."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 22
+  },
+  {
+    "id": "open-js-023",
+    "title": "Vòng lặp JavaScript — Loops",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Loops",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Lặp lại thao tác trên dữ liệu.",
+    "purpose": "Duyệt danh sách bằng các cấu trúc lặp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Duyệt danh sách bằng các cấu trúc lặp."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 23
+  },
+  {
+    "id": "open-js-024",
+    "title": "Hàm JavaScript — Functions",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Functions",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Đóng gói thao tác thành các hàm tái sử dụng.",
+    "purpose": "Khai báo và gọi hàm với tham số.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Khai báo và gọi hàm với tham số."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 24
+  },
+  {
+    "id": "open-js-025",
+    "title": "Sự kiện JavaScript — Events",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Phản hồi thao tác của người dùng và sự kiện trình duyệt.",
+    "purpose": "Gắn bộ lắng nghe sự kiện cho nút.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Gắn bộ lắng nghe sự kiện cho nút."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 25
+  },
+  {
+    "id": "open-js-026",
+    "title": "Đối tượng JavaScript — Object basics",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Object_basics",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Thuộc tính và phương thức của đối tượng.",
+    "purpose": "Mô hình hóa một học liệu dưới dạng object.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Mô hình hóa một học liệu dưới dạng object."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 26
+  },
+  {
+    "id": "open-js-027",
+    "title": "Thao tác DOM — DOM scripting",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Truy vấn và cập nhật cây DOM của trang web.",
+    "purpose": "Thay đổi nội dung giao diện bằng JavaScript.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thay đổi nội dung giao diện bằng JavaScript."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 27
+  },
+  {
+    "id": "open-js-028",
+    "title": "Yêu cầu mạng JavaScript — Network requests",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Network_requests",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tải dữ liệu từ máy chủ qua HTTP bằng JavaScript.",
+    "purpose": "Đọc dữ liệu API và xử lý lỗi yêu cầu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Đọc dữ liệu API và xử lý lỗi yêu cầu."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 28
+  },
+  {
+    "id": "open-js-029",
+    "title": "Làm việc với JSON — Working with JSON",
+    "courseCode": "INT3306",
+    "courseName": "Phát triển ứng dụng Web",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "MDN Web Docs",
+    "sourceUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON",
+    "publisher": "MDN Web Docs",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Định dạng dữ liệu JSON và cách chuyển đổi với JavaScript.",
+    "purpose": "Đọc, tạo và kiểm tra cấu trúc JSON.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Đọc, tạo và kiểm tra cấu trúc JSON."
+    ],
+    "prerequisites": [
+      "HTML và CSS cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 29
+  },
+  {
+    "id": "open-react-001",
+    "title": "React Quick Start — Bắt đầu với React",
+    "courseCode": "WEB-REACT",
+    "courseName": "Phát triển giao diện React",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "React Documentation",
+    "sourceUrl": "https://react.dev/learn",
+    "publisher": "React Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các khái niệm component, JSX, sự kiện và state trong React.",
+    "purpose": "Tạo component hiển thị dữ liệu và nút tương tác.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo component hiển thị dữ liệu và nút tương tác."
+    ],
+    "prerequisites": [
+      "HTML, CSS và JavaScript."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-react-002",
+    "title": "Mô tả giao diện — Describing the UI",
+    "courseCode": "WEB-REACT",
+    "courseName": "Phát triển giao diện React",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "React Documentation",
+    "sourceUrl": "https://react.dev/learn/describing-the-ui",
+    "publisher": "React Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức giao diện thành component và truyền props.",
+    "purpose": "Phân tách một trang thành các component tái sử dụng.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân tách một trang thành các component tái sử dụng."
+    ],
+    "prerequisites": [
+      "HTML, CSS và JavaScript."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-react-003",
+    "title": "Tương tác React — Adding Interactivity",
+    "courseCode": "WEB-REACT",
+    "courseName": "Phát triển giao diện React",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "React Documentation",
+    "sourceUrl": "https://react.dev/learn/adding-interactivity",
+    "publisher": "React Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cách xử lý sự kiện và cập nhật state.",
+    "purpose": "Cập nhật giao diện khi người dùng tương tác.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Cập nhật giao diện khi người dùng tương tác."
+    ],
+    "prerequisites": [
+      "HTML, CSS và JavaScript."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-react-004",
+    "title": "Quản lý trạng thái — Managing State",
+    "courseCode": "WEB-REACT",
+    "courseName": "Phát triển giao diện React",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "React Documentation",
+    "sourceUrl": "https://react.dev/learn/managing-state",
+    "publisher": "React Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức state và chia sẻ dữ liệu giữa component.",
+    "purpose": "Giảm dữ liệu trạng thái trùng lặp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Giảm dữ liệu trạng thái trùng lặp."
+    ],
+    "prerequisites": [
+      "HTML, CSS và JavaScript."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-react-005",
+    "title": "Tư duy React — Thinking in React",
+    "courseCode": "WEB-REACT",
+    "courseName": "Phát triển giao diện React",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "React Documentation",
+    "sourceUrl": "https://react.dev/learn/thinking-in-react",
+    "publisher": "React Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Phân tích mockup, xác định component và luồng dữ liệu.",
+    "purpose": "Thiết kế bộ lọc tìm kiếm theo dữ liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thiết kế bộ lọc tìm kiếm theo dữ liệu."
+    ],
+    "prerequisites": [
+      "HTML, CSS và JavaScript."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-react-006",
+    "title": "Refs và Effects — Escape Hatches",
+    "courseCode": "WEB-REACT",
+    "courseName": "Phát triển giao diện React",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "React Documentation",
+    "sourceUrl": "https://react.dev/learn/escape-hatches",
+    "publisher": "React Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Kết nối component React với DOM và hệ thống bên ngoài.",
+    "purpose": "Xác định lúc cần refs hoặc effects.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Xác định lúc cần refs hoặc effects."
+    ],
+    "prerequisites": [
+      "HTML, CSS và JavaScript."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-ods-001",
+    "title": "Danh sách dựa trên mảng — Array-Based Lists",
+    "courseCode": "INT2210",
+    "courseName": "Cấu trúc dữ liệu và giải thuật",
+    "major": "Công nghệ thông tin",
+    "format": "Giáo trình",
+    "source": "Open Data Structures — Pat Morin",
+    "sourceUrl": "https://opendatastructures.org/ods-python/2_Array_Based_Lists.html",
+    "publisher": "Open Data Structures — Pat Morin",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các cấu trúc danh sách sử dụng mảng và thao tác truy cập.",
+    "purpose": "So sánh chi phí truy cập, chèn và xóa.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "So sánh chi phí truy cập, chèn và xóa."
+    ],
+    "prerequisites": [
+      "Lập trình cơ bản và khái niệm độ phức tạp."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-ods-002",
+    "title": "Danh sách liên kết — Linked Lists",
+    "courseCode": "INT2210",
+    "courseName": "Cấu trúc dữ liệu và giải thuật",
+    "major": "Công nghệ thông tin",
+    "format": "Giáo trình",
+    "source": "Open Data Structures — Pat Morin",
+    "sourceUrl": "https://opendatastructures.org/ods-python/3_Linked_Lists.html",
+    "publisher": "Open Data Structures — Pat Morin",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức dữ liệu bằng các nút và liên kết.",
+    "purpose": "Minh họa thao tác chèn và xóa nút.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Minh họa thao tác chèn và xóa nút."
+    ],
+    "prerequisites": [
+      "Lập trình cơ bản và khái niệm độ phức tạp."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-ods-003",
+    "title": "Bảng băm — Hash Tables",
+    "courseCode": "INT2210",
+    "courseName": "Cấu trúc dữ liệu và giải thuật",
+    "major": "Công nghệ thông tin",
+    "format": "Giáo trình",
+    "source": "Open Data Structures — Pat Morin",
+    "sourceUrl": "https://opendatastructures.org/ods-python/5_Hash_Tables.html",
+    "publisher": "Open Data Structures — Pat Morin",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Dùng hàm băm để lưu và tìm phần tử.",
+    "purpose": "Giải thích xử lý va chạm trong bảng băm.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Giải thích xử lý va chạm trong bảng băm."
+    ],
+    "prerequisites": [
+      "Lập trình cơ bản và khái niệm độ phức tạp."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-ods-004",
+    "title": "Cây nhị phân — Binary Trees",
+    "courseCode": "INT2210",
+    "courseName": "Cấu trúc dữ liệu và giải thuật",
+    "major": "Công nghệ thông tin",
+    "format": "Giáo trình",
+    "source": "Open Data Structures — Pat Morin",
+    "sourceUrl": "https://opendatastructures.org/ods-python/6_Binary_Trees.html",
+    "publisher": "Open Data Structures — Pat Morin",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các quan hệ nút cha, nút con và duyệt cây.",
+    "purpose": "Phân tích cấu trúc và thao tác tìm kiếm trên cây.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân tích cấu trúc và thao tác tìm kiếm trên cây."
+    ],
+    "prerequisites": [
+      "Lập trình cơ bản và khái niệm độ phức tạp."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-ods-005",
+    "title": "Heap và hàng đợi ưu tiên — Heaps",
+    "courseCode": "INT2210",
+    "courseName": "Cấu trúc dữ liệu và giải thuật",
+    "major": "Công nghệ thông tin",
+    "format": "Giáo trình",
+    "source": "Open Data Structures — Pat Morin",
+    "sourceUrl": "https://opendatastructures.org/ods-python/10_Heaps.html",
+    "publisher": "Open Data Structures — Pat Morin",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cấu trúc heap hỗ trợ truy xuất phần tử ưu tiên.",
+    "purpose": "Giải thích duy trì tính chất heap.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Giải thích duy trì tính chất heap."
+    ],
+    "prerequisites": [
+      "Lập trình cơ bản và khái niệm độ phức tạp."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-ods-006",
+    "title": "Thuật toán sắp xếp — Sorting Algorithms",
+    "courseCode": "INT2210",
+    "courseName": "Cấu trúc dữ liệu và giải thuật",
+    "major": "Công nghệ thông tin",
+    "format": "Giáo trình",
+    "source": "Open Data Structures — Pat Morin",
+    "sourceUrl": "https://opendatastructures.org/ods-python/11_Sorting_Algorithms.html",
+    "publisher": "Open Data Structures — Pat Morin",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các cách sắp xếp và đánh giá chi phí tính toán.",
+    "purpose": "So sánh thuật toán sắp xếp theo đầu vào.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "So sánh thuật toán sắp xếp theo đầu vào."
+    ],
+    "prerequisites": [
+      "Lập trình cơ bản và khái niệm độ phức tạp."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-ods-007",
+    "title": "Đồ thị — Graphs",
+    "courseCode": "INT2210",
+    "courseName": "Cấu trúc dữ liệu và giải thuật",
+    "major": "Công nghệ thông tin",
+    "format": "Giáo trình",
+    "source": "Open Data Structures — Pat Morin",
+    "sourceUrl": "https://opendatastructures.org/ods-python/12_Graphs.html",
+    "publisher": "Open Data Structures — Pat Morin",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Biểu diễn đồ thị và các thuật toán duyệt.",
+    "purpose": "Chọn biểu diễn và thực hiện duyệt đồ thị.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn biểu diễn và thực hiện duyệt đồ thị."
+    ],
+    "prerequisites": [
+      "Lập trình cơ bản và khái niệm độ phức tạp."
+    ],
+    "duration": "",
+    "learningOrder": 7
+  },
+  {
+    "id": "open-py-001",
+    "title": "Trình thông dịch Python — Using the Python Interpreter",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/interpreter.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khởi chạy Python và sử dụng chế độ tương tác.",
+    "purpose": "Chạy một đoạn mã bằng interpreter.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chạy một đoạn mã bằng interpreter."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-py-002",
+    "title": "Nhập môn Python — An Informal Introduction",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/introduction.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Số, văn bản, danh sách và cú pháp Python cơ bản.",
+    "purpose": "Viết biểu thức và thao tác danh sách đơn giản.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết biểu thức và thao tác danh sách đơn giản."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-py-003",
+    "title": "Luồng điều khiển — More Control Flow Tools",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/controlflow.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Điều kiện, vòng lặp và định nghĩa hàm.",
+    "purpose": "Tổ chức logic bằng if, for và hàm.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tổ chức logic bằng if, for và hàm."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-py-004",
+    "title": "Cấu trúc dữ liệu Python — Data Structures",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/datastructures.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "List, tuple, set, dictionary và cách duyệt.",
+    "purpose": "Chọn kiểu dữ liệu thích hợp cho từng bài toán.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn kiểu dữ liệu thích hợp cho từng bài toán."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-py-005",
+    "title": "Module Python — Modules",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/modules.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức chương trình thành module và package.",
+    "purpose": "Tách mã và nhập module đúng cách.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tách mã và nhập module đúng cách."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-py-006",
+    "title": "Nhập xuất Python — Input and Output",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/inputoutput.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Định dạng chuỗi, đọc ghi tệp và dữ liệu JSON.",
+    "purpose": "Đọc và ghi dữ liệu vào tệp an toàn.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Đọc và ghi dữ liệu vào tệp an toàn."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-py-007",
+    "title": "Lỗi và ngoại lệ Python — Errors and Exceptions",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/errors.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cách phát hiện, bắt và xử lý ngoại lệ.",
+    "purpose": "Xử lý lỗi nhập liệu bằng try và except.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Xử lý lỗi nhập liệu bằng try và except."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 7
+  },
+  {
+    "id": "open-py-008",
+    "title": "Lớp Python — Classes",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/classes.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Đối tượng, lớp, phạm vi và kế thừa.",
+    "purpose": "Thiết kế một lớp có thuộc tính và phương thức.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thiết kế một lớp có thuộc tính và phương thức."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 8
+  },
+  {
+    "id": "open-py-009",
+    "title": "Thư viện chuẩn Python — Standard Library",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/stdlib.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các module chuẩn phục vụ thao tác hệ thống, thời gian và toán học.",
+    "purpose": "Chọn module chuẩn cho tác vụ đơn giản.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn module chuẩn cho tác vụ đơn giản."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 9
+  },
+  {
+    "id": "open-py-010",
+    "title": "Môi trường ảo Python — Virtual Environments and Packages",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/venv.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Quản lý phụ thuộc và cài đặt package với pip.",
+    "purpose": "Tạo môi trường ảo riêng cho dự án.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo môi trường ảo riêng cho dự án."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 10
+  },
+  {
+    "id": "open-py-011",
+    "title": "Số dấu phẩy động — Floating-Point Arithmetic",
+    "courseCode": "PY-BASE",
+    "courseName": "Lập trình Python",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/floatingpoint.html",
+    "publisher": "Python Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Sai số biểu diễn số thực trên máy tính.",
+    "purpose": "Giải thích sai số làm tròn khi tính toán.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Giải thích sai số làm tròn khi tính toán."
+    ],
+    "prerequisites": [
+      "Kiến thức lập trình nhập môn."
+    ],
+    "duration": "",
+    "learningOrder": 11
+  },
+  {
+    "id": "open-np-001",
+    "title": "NumPy là gì? — What is NumPy?",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Vai trò của ndarray và tính toán trên mảng.",
+    "purpose": "Phân biệt ndarray với danh sách Python.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt ndarray với danh sách Python."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-np-002",
+    "title": "Cài đặt NumPy — Installing NumPy",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/install/",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Hướng dẫn thiết lập thư viện trong môi trường Python.",
+    "purpose": "Cài và kiểm tra phiên bản NumPy.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Cài và kiểm tra phiên bản NumPy."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-np-003",
+    "title": "NumPy cho người mới — Absolute Beginners",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các thao tác đầu tiên với mảng nhiều chiều.",
+    "purpose": "Tạo mảng và kiểm tra shape.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo mảng và kiểm tra shape."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-np-004",
+    "title": "NumPy Quickstart — Thực hành nhanh",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/quickstart.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Làm quen với chiều, hình dạng và phép toán trên mảng.",
+    "purpose": "Tính toán trên mảng hai chiều.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tính toán trên mảng hai chiều."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-np-005",
+    "title": "Tạo mảng NumPy — Array creation",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.creation.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khởi tạo ndarray từ dữ liệu hoặc hàm tạo mảng.",
+    "purpose": "Chọn cách tạo mảng theo bài toán.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn cách tạo mảng theo bài toán."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-np-006",
+    "title": "Chỉ số và lát cắt — Indexing on ndarrays",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.indexing.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Truy cập phần tử, lát cắt và chỉ số nâng cao.",
+    "purpose": "Chọn tập con dữ liệu bằng indexing.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn tập con dữ liệu bằng indexing."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-np-007",
+    "title": "Kiểu dữ liệu NumPy — Data types",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.types.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Dtype và các kiểu số trong ndarray.",
+    "purpose": "Chọn kiểu dữ liệu phù hợp với độ chính xác.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn kiểu dữ liệu phù hợp với độ chính xác."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 7
+  },
+  {
+    "id": "open-np-008",
+    "title": "Broadcasting trong NumPy",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Quy tắc phối hợp các mảng khác hình dạng.",
+    "purpose": "Dự đoán shape kết quả khi tính toán.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Dự đoán shape kết quả khi tính toán."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 8
+  },
+  {
+    "id": "open-np-009",
+    "title": "Bản sao và view — Copies and views",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.copies.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cách mảng chia sẻ hoặc sao chép vùng dữ liệu.",
+    "purpose": "Kiểm tra việc sửa một mảng có ảnh hưởng mảng khác.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Kiểm tra việc sửa một mảng có ảnh hưởng mảng khác."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 9
+  },
+  {
+    "id": "open-np-010",
+    "title": "Hàm phổ quát NumPy — Universal functions",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.ufuncs.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Phép toán vector hóa thông qua ufunc.",
+    "purpose": "Áp dụng ufunc thay cho vòng lặp thủ công.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Áp dụng ufunc thay cho vòng lặp thủ công."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 10
+  },
+  {
+    "id": "open-np-011",
+    "title": "Nhập xuất dữ liệu NumPy — I/O",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.io.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Đọc ghi dữ liệu cho mảng NumPy.",
+    "purpose": "Lưu kết quả tính toán và nạp lại dữ liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Lưu kết quả tính toán và nạp lại dữ liệu."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 11
+  },
+  {
+    "id": "open-np-012",
+    "title": "Mảng có cấu trúc — Structured arrays",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "NumPy Documentation",
+    "sourceUrl": "https://numpy.org/doc/stable/user/basics.rec.html",
+    "publisher": "NumPy Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Mảng chứa trường có kiểu dữ liệu riêng.",
+    "purpose": "Tạo một mảng gồm nhiều trường dữ liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo một mảng gồm nhiều trường dữ liệu."
+    ],
+    "prerequisites": [
+      "Lập trình Python cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 12
+  },
+  {
+    "id": "open-pd-013",
+    "title": "10 minutes to pandas — Nhập môn pandas",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Quy trình cơ bản từ tạo bảng tới lọc và tổng hợp dữ liệu.",
+    "purpose": "Thực hiện chuỗi thao tác pandas đầu tiên.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thực hiện chuỗi thao tác pandas đầu tiên."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 13
+  },
+  {
+    "id": "open-pd-014",
+    "title": "Series và DataFrame — Intro to data structures",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/dsintro.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Hai cấu trúc dữ liệu cốt lõi của pandas.",
+    "purpose": "Phân biệt Series và DataFrame.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt Series và DataFrame."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 14
+  },
+  {
+    "id": "open-pd-015",
+    "title": "Chức năng pandas cơ bản — Essential basic functionality",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/basics.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Xem dữ liệu, thống kê và thao tác trên nhãn.",
+    "purpose": "Khảo sát một tập dữ liệu dạng bảng.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Khảo sát một tập dữ liệu dạng bảng."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 15
+  },
+  {
+    "id": "open-pd-016",
+    "title": "Đọc ghi dữ liệu pandas — IO tools",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/io.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các phương thức làm việc với CSV và định dạng lưu trữ khác.",
+    "purpose": "Nhập dữ liệu từ tệp và xuất kết quả.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Nhập dữ liệu từ tệp và xuất kết quả."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 16
+  },
+  {
+    "id": "open-pd-017",
+    "title": "Lọc và chọn dữ liệu — Indexing and selecting data",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/indexing.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Lựa chọn theo nhãn, vị trí và điều kiện.",
+    "purpose": "Dùng loc và iloc đúng trường hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Dùng loc và iloc đúng trường hợp."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 17
+  },
+  {
+    "id": "open-pd-018",
+    "title": "Dữ liệu thiếu — Working with missing data",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/missing_data.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Nhận diện và xử lý giá trị thiếu.",
+    "purpose": "Đánh giá cách loại bỏ hoặc điền dữ liệu thiếu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Đánh giá cách loại bỏ hoặc điền dữ liệu thiếu."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 18
+  },
+  {
+    "id": "open-pd-019",
+    "title": "Nhãn trùng lặp — Duplicate Labels",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/duplicates.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tác động của nhãn không duy nhất trong bảng.",
+    "purpose": "Kiểm tra và xử lý index trùng lặp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Kiểm tra và xử lý index trùng lặp."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 19
+  },
+  {
+    "id": "open-pd-020",
+    "title": "Dữ liệu văn bản — Working with text data",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/text.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các thao tác trên cột chuỗi.",
+    "purpose": "Chuẩn hóa và tách chuỗi trong bảng.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chuẩn hóa và tách chuỗi trong bảng."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 20
+  },
+  {
+    "id": "open-pd-021",
+    "title": "Dữ liệu phân loại — Categorical data",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/categorical.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Biểu diễn biến phân loại và thứ tự danh mục.",
+    "purpose": "Chuyển biến thích hợp thành categorical.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chuyển biến thích hợp thành categorical."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 21
+  },
+  {
+    "id": "open-pd-022",
+    "title": "Ghép bảng — Merge, join, concatenate and compare",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/merging.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Kết hợp bảng theo khóa hoặc trục.",
+    "purpose": "Ghép hai bảng và kiểm tra kết quả.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Ghép hai bảng và kiểm tra kết quả."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 22
+  },
+  {
+    "id": "open-pd-023",
+    "title": "Tổng hợp theo nhóm — Group by",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Chia dữ liệu theo nhóm và áp dụng thống kê.",
+    "purpose": "Tính tổng và trung bình theo nhóm.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tính tổng và trung bình theo nhóm."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 23
+  },
+  {
+    "id": "open-pd-024",
+    "title": "Định dạng lại bảng — Reshaping and pivot tables",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/reshaping.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Chuyển đổi cấu trúc bảng bằng pivot và melt.",
+    "purpose": "Chuyển dữ liệu giữa dạng rộng và dài.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chuyển dữ liệu giữa dạng rộng và dài."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 24
+  },
+  {
+    "id": "open-pd-025",
+    "title": "Chỉ số nhiều cấp — MultiIndex",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/advanced.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức và chọn dữ liệu với index phân cấp.",
+    "purpose": "Truy vấn bảng có nhiều cấp chỉ số.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Truy vấn bảng có nhiều cấp chỉ số."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 25
+  },
+  {
+    "id": "open-pd-026",
+    "title": "Chuỗi thời gian — Time series",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Xử lý ngày giờ, tần suất và dữ liệu theo thời gian.",
+    "purpose": "Tạo chỉ số thời gian và tổng hợp theo kỳ.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo chỉ số thời gian và tổng hợp theo kỳ."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 26
+  },
+  {
+    "id": "open-pd-027",
+    "title": "Khoảng thời gian — Time deltas",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/timedeltas.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Biểu diễn và tính toán chênh lệch thời gian.",
+    "purpose": "Tính thời lượng từ các mốc thời gian.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tính thời lượng từ các mốc thời gian."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 27
+  },
+  {
+    "id": "open-pd-028",
+    "title": "Tính toán cửa sổ — Windowing operations",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/window.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Thống kê trên cửa sổ trượt và cửa sổ mở rộng.",
+    "purpose": "Tính trung bình trượt trên chuỗi số liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tính trung bình trượt trên chuỗi số liệu."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 28
+  },
+  {
+    "id": "open-pd-029",
+    "title": "Trực quan hóa pandas — Chart visualization",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/visualization.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tạo các biểu đồ từ dữ liệu Series và DataFrame.",
+    "purpose": "Chọn biểu đồ mô tả dữ liệu phù hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn biểu đồ mô tả dữ liệu phù hợp."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 29
+  },
+  {
+    "id": "open-pd-030",
+    "title": "Tối ưu hiệu năng pandas — Enhancing performance",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/enhancingperf.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các phương pháp giảm chi phí xử lý dữ liệu.",
+    "purpose": "Xác định phép toán có thể tối ưu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Xác định phép toán có thể tối ưu."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 30
+  },
+  {
+    "id": "open-pd-031",
+    "title": "Xử lý tập dữ liệu lớn — Scaling to large datasets",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/scale.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các phương pháp giảm bộ nhớ và chia nhỏ dữ liệu.",
+    "purpose": "Chọn chiến lược xử lý bảng lớn.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn chiến lược xử lý bảng lớn."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 31
+  },
+  {
+    "id": "open-pd-032",
+    "title": "Dữ liệu thưa — Sparse data structures",
+    "courseCode": "DAT2101",
+    "courseName": "Nhập môn Khoa học dữ liệu",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "pandas Documentation",
+    "sourceUrl": "https://pandas.pydata.org/docs/user_guide/sparse.html",
+    "publisher": "pandas Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Biểu diễn dữ liệu nhiều giá trị lặp hoặc rỗng.",
+    "purpose": "Nhận diện trường hợp có thể dùng kiểu sparse.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Nhận diện trường hợp có thể dùng kiểu sparse."
+    ],
+    "prerequisites": [
+      "Python và kiến thức mảng cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 32
+  },
+  {
+    "id": "open-sql-001",
+    "title": "Cài đặt PostgreSQL — Installation",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-install.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Chuẩn bị hệ quản trị PostgreSQL để thực hành.",
+    "purpose": "Kiểm tra môi trường cơ sở dữ liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Kiểm tra môi trường cơ sở dữ liệu."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-sql-002",
+    "title": "Kiến trúc PostgreSQL — Architectural Fundamentals",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-arch.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Mô hình client-server và thành phần hệ thống.",
+    "purpose": "Phân biệt ứng dụng khách và máy chủ dữ liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt ứng dụng khách và máy chủ dữ liệu."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-sql-003",
+    "title": "Tạo cơ sở dữ liệu — Creating a Database",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-createdb.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khởi tạo cơ sở dữ liệu PostgreSQL.",
+    "purpose": "Tạo cơ sở dữ liệu dùng cho bài thực hành.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo cơ sở dữ liệu dùng cho bài thực hành."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-sql-004",
+    "title": "Truy cập cơ sở dữ liệu — Accessing a Database",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-accessdb.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Kết nối và dùng công cụ tương tác PostgreSQL.",
+    "purpose": "Kết nối thành công tới cơ sở dữ liệu.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Kết nối thành công tới cơ sở dữ liệu."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-sql-005",
+    "title": "Tạo bảng SQL — Creating a New Table",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-table.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khai báo cấu trúc bảng và kiểu cột.",
+    "purpose": "Viết lệnh CREATE TABLE.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết lệnh CREATE TABLE."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-sql-006",
+    "title": "Thêm dữ liệu SQL — Populating a Table With Rows",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-populate.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Đưa bản ghi vào bảng quan hệ.",
+    "purpose": "Viết lệnh INSERT cho nhiều bản ghi.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết lệnh INSERT cho nhiều bản ghi."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-sql-007",
+    "title": "Truy vấn SQL — Querying a Table",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-select.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Lấy dữ liệu bằng SELECT và điều kiện truy vấn.",
+    "purpose": "Lọc dữ liệu theo điều kiện và sắp xếp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Lọc dữ liệu theo điều kiện và sắp xếp."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 7
+  },
+  {
+    "id": "open-sql-008",
+    "title": "Kết nối bảng — Joins Between Tables",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-join.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Ghép dữ liệu từ nhiều bảng quan hệ.",
+    "purpose": "Thực hiện JOIN dựa trên khóa.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thực hiện JOIN dựa trên khóa."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 8
+  },
+  {
+    "id": "open-sql-009",
+    "title": "Hàm tổng hợp — Aggregate Functions",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tính toán số lượng, tổng, trung bình theo nhóm.",
+    "purpose": "Viết truy vấn GROUP BY và HAVING.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết truy vấn GROUP BY và HAVING."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 9
+  },
+  {
+    "id": "open-sql-010",
+    "title": "Cập nhật dữ liệu — Updates",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-update.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Thay đổi giá trị các bản ghi trong bảng.",
+    "purpose": "Sử dụng UPDATE với điều kiện phù hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Sử dụng UPDATE với điều kiện phù hợp."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 10
+  },
+  {
+    "id": "open-sql-011",
+    "title": "Xóa dữ liệu — Deletions",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-delete.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Loại bỏ bản ghi thỏa điều kiện.",
+    "purpose": "Kiểm tra điều kiện trước khi DELETE.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Kiểm tra điều kiện trước khi DELETE."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 11
+  },
+  {
+    "id": "open-sql-012",
+    "title": "Khung nhìn SQL — Views",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-views.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Lưu định nghĩa truy vấn dưới dạng view.",
+    "purpose": "Tạo view phục vụ tra cứu lặp lại.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo view phục vụ tra cứu lặp lại."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 12
+  },
+  {
+    "id": "open-sql-013",
+    "title": "Khóa ngoại SQL — Foreign Keys",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-fk.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Duy trì tính toàn vẹn tham chiếu giữa bảng.",
+    "purpose": "Khai báo ràng buộc khóa ngoại.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Khai báo ràng buộc khóa ngoại."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 13
+  },
+  {
+    "id": "open-sql-014",
+    "title": "Giao dịch SQL — Transactions",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức thao tác thành giao dịch có thể commit hoặc rollback.",
+    "purpose": "Minh họa tính nhất quán của giao dịch.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Minh họa tính nhất quán của giao dịch."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 14
+  },
+  {
+    "id": "open-sql-015",
+    "title": "Hàm cửa sổ SQL — Window Functions",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-window.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tính thống kê theo tập hàng mà vẫn giữ chi tiết từng hàng.",
+    "purpose": "Viết hàm cửa sổ có PARTITION BY.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Viết hàm cửa sổ có PARTITION BY."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 15
+  },
+  {
+    "id": "open-sql-016",
+    "title": "Kế thừa bảng — Inheritance",
+    "courseCode": "DB-SQL",
+    "courseName": "Cơ sở dữ liệu và SQL",
+    "major": "Công nghệ thông tin",
+    "format": "Hướng dẫn trực tuyến",
+    "source": "PostgreSQL Documentation",
+    "sourceUrl": "https://www.postgresql.org/docs/current/tutorial-inheritance.html",
+    "publisher": "PostgreSQL Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cơ chế kế thừa bảng đặc thù trong PostgreSQL.",
+    "purpose": "Nhận diện trường hợp và giới hạn của kế thừa bảng.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Nhận diện trường hợp và giới hạn của kế thừa bảng."
+    ],
+    "prerequisites": [
+      "Kỹ năng máy tính và lập trình cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 16
+  },
+  {
+    "id": "open-git-001",
+    "title": "Quản lý phiên bản — About Version Control",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khái niệm hệ thống quản lý phiên bản và lịch sử thay đổi.",
+    "purpose": "Giải thích vai trò của version control.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Giải thích vai trò của version control."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-git-002",
+    "title": "Cài đặt Git — Installing Git",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Getting-Started-Installing-Git",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Thiết lập Git trên các hệ điều hành.",
+    "purpose": "Kiểm tra Git sau khi cài đặt.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Kiểm tra Git sau khi cài đặt."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-git-003",
+    "title": "Thiết lập Git lần đầu — First-Time Git Setup",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cấu hình danh tính và tùy chọn Git.",
+    "purpose": "Thiết lập user.name và user.email.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thiết lập user.name và user.email."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-git-004",
+    "title": "Tạo và lấy kho Git — Getting a Git Repository",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Khởi tạo repository và sao chép repository sẵn có.",
+    "purpose": "Dùng git init hoặc git clone đúng tình huống.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Dùng git init hoặc git clone đúng tình huống."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-git-005",
+    "title": "Ghi nhận thay đổi — Recording Changes",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Vòng đời tệp, staging và commit.",
+    "purpose": "Tạo commit có nội dung rõ ràng.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tạo commit có nội dung rõ ràng."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-git-006",
+    "title": "Xem lịch sử commit — Viewing the Commit History",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Đọc và lọc lịch sử thay đổi của repository.",
+    "purpose": "Sử dụng git log để truy vết commit.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Sử dụng git log để truy vết commit."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-git-007",
+    "title": "Hoàn tác thay đổi — Undoing Things",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các thao tác hoàn tác và điều chỉnh trạng thái Git.",
+    "purpose": "Phân biệt hoàn tác ở working tree và commit.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt hoàn tác ở working tree và commit."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 7
+  },
+  {
+    "id": "open-git-008",
+    "title": "Làm việc với remote — Working with Remotes",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Quản lý remote và trao đổi thay đổi giữa kho.",
+    "purpose": "Thực hành fetch và push trên repo thử nghiệm.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thực hành fetch và push trên repo thử nghiệm."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 8
+  },
+  {
+    "id": "open-git-009",
+    "title": "Đánh dấu phiên bản — Tagging",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Basics-Tagging",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tạo tag cho các mốc phát hành.",
+    "purpose": "Gắn tag cho bản phát hành.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Gắn tag cho bản phát hành."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 9
+  },
+  {
+    "id": "open-git-010",
+    "title": "Nhánh Git — Branches in a Nutshell",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Cơ chế biểu diễn nhánh trong Git.",
+    "purpose": "Giải thích vì sao dùng branch trong phát triển.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Giải thích vì sao dùng branch trong phát triển."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 10
+  },
+  {
+    "id": "open-git-011",
+    "title": "Tạo và hợp nhất nhánh — Basic Branching and Merging",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tách nhánh và hợp nhất thay đổi.",
+    "purpose": "Thực hành merge và nhận diện xung đột.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thực hành merge và nhận diện xung đột."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 11
+  },
+  {
+    "id": "open-git-012",
+    "title": "Quản lý nhánh — Branch Management",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Branching-Branch-Management",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Liệt kê, kiểm tra và quản lý branch.",
+    "purpose": "Theo dõi nhánh đã hợp nhất.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Theo dõi nhánh đã hợp nhất."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 12
+  },
+  {
+    "id": "open-git-013",
+    "title": "Quy trình làm việc theo nhánh — Branching Workflows",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức các nhánh phục vụ cộng tác nhóm.",
+    "purpose": "Lựa chọn workflow phù hợp quy mô nhóm.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Lựa chọn workflow phù hợp quy mô nhóm."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 13
+  },
+  {
+    "id": "open-git-014",
+    "title": "Nhánh từ xa — Remote Branches",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Theo dõi trạng thái nhánh trên remote.",
+    "purpose": "Phân biệt nhánh cục bộ và remote-tracking.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt nhánh cục bộ và remote-tracking."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 14
+  },
+  {
+    "id": "open-git-015",
+    "title": "Rebase trong Git — Rebasing",
+    "courseCode": "DEV-GIT",
+    "courseName": "Quản lý phiên bản phần mềm",
+    "major": "Kỹ thuật phần mềm",
+    "format": "Giáo trình",
+    "source": "Pro Git — Scott Chacon & Ben Straub",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Branching-Rebasing",
+    "publisher": "Pro Git — Scott Chacon & Ben Straub",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tổ chức lại lịch sử commit bằng rebase.",
+    "purpose": "Phân biệt rebase và merge trên nhánh thử nghiệm.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt rebase và merge trên nhánh thử nghiệm."
+    ],
+    "prerequisites": [
+      "Biết thao tác tệp và dòng lệnh cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 15
+  },
+  {
+    "id": "open-ml-001",
+    "title": "Tiền xử lý dữ liệu — Preprocessing data",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/preprocessing.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Chuẩn hóa và biến đổi đặc trưng cho mô hình.",
+    "purpose": "Chọn cách scale đặc trưng phù hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn cách scale đặc trưng phù hợp."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 1
+  },
+  {
+    "id": "open-ml-002",
+    "title": "Điền giá trị thiếu — Imputation of missing values",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/impute.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các phương pháp điền giá trị thiếu trước khi huấn luyện.",
+    "purpose": "Thiết lập imputer chỉ học từ dữ liệu train.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Thiết lập imputer chỉ học từ dữ liệu train."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 2
+  },
+  {
+    "id": "open-ml-003",
+    "title": "Pipeline học máy — Pipelines and composite estimators",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/compose.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Kết hợp các bước biến đổi và huấn luyện thành quy trình.",
+    "purpose": "Tổ chức preprocessing và estimator trong pipeline.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Tổ chức preprocessing và estimator trong pipeline."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 3
+  },
+  {
+    "id": "open-ml-004",
+    "title": "Mô hình tuyến tính — Linear Models",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/linear_model.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các mô hình dựa trên quan hệ tuyến tính giữa biến.",
+    "purpose": "Phân biệt hồi quy tuyến tính và logistic.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Phân biệt hồi quy tuyến tính và logistic."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 4
+  },
+  {
+    "id": "open-ml-005",
+    "title": "Láng giềng gần nhất — Nearest Neighbors",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/neighbors.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Học máy dựa vào khoảng cách giữa các điểm dữ liệu.",
+    "purpose": "Áp dụng KNN và chọn thước đo khoảng cách.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Áp dụng KNN và chọn thước đo khoảng cách."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 5
+  },
+  {
+    "id": "open-ml-006",
+    "title": "Naive Bayes",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/naive_bayes.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Nhóm mô hình phân loại dựa trên xác suất có điều kiện.",
+    "purpose": "Giải thích giả thiết của Naive Bayes.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Giải thích giả thiết của Naive Bayes."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 6
+  },
+  {
+    "id": "open-ml-007",
+    "title": "Cây quyết định — Decision Trees",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/tree.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Mô hình chia dữ liệu theo điều kiện đặc trưng.",
+    "purpose": "Huấn luyện và diễn giải cây quyết định.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Huấn luyện và diễn giải cây quyết định."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 7
+  },
+  {
+    "id": "open-ml-008",
+    "title": "Mô hình tổ hợp — Ensembles và Random Forest",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/ensemble.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Kết hợp nhiều mô hình, gồm random forest và boosting.",
+    "purpose": "So sánh một cây và mô hình tổ hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "So sánh một cây và mô hình tổ hợp."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 8
+  },
+  {
+    "id": "open-ml-009",
+    "title": "Máy vector hỗ trợ — Support Vector Machines",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/svm.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Phương pháp học có giám sát dựa trên biên phân tách.",
+    "purpose": "Khảo sát ảnh hưởng của kernel và tham số.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Khảo sát ảnh hưởng của kernel và tham số."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 9
+  },
+  {
+    "id": "open-ml-010",
+    "title": "Phân cụm — Clustering",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/clustering.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các thuật toán nhóm dữ liệu không có nhãn.",
+    "purpose": "So sánh ý nghĩa kết quả phân cụm.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "So sánh ý nghĩa kết quả phân cụm."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 10
+  },
+  {
+    "id": "open-ml-011",
+    "title": "Giảm chiều không giám sát — Dimensionality Reduction",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/unsupervised_reduction.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Biến đổi dữ liệu sang không gian ít chiều hơn.",
+    "purpose": "Đánh giá mục đích giảm chiều trước mô hình hóa.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Đánh giá mục đích giảm chiều trước mô hình hóa."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 11
+  },
+  {
+    "id": "open-ml-012",
+    "title": "Kiểm định chéo — Cross-validation",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Đánh giá mô hình qua nhiều lần phân chia dữ liệu.",
+    "purpose": "Chọn chiến lược cross-validation phù hợp.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn chiến lược cross-validation phù hợp."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 12
+  },
+  {
+    "id": "open-ml-013",
+    "title": "Thước đo đánh giá — Metrics and scoring",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Các chỉ số đo chất lượng dự đoán.",
+    "purpose": "Chọn metric phù hợp loại bài toán.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Chọn metric phù hợp loại bài toán."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 13
+  },
+  {
+    "id": "open-ml-014",
+    "title": "Tối ưu siêu tham số — Tuning hyper-parameters",
+    "courseCode": "DS-ML",
+    "courseName": "Học máy ứng dụng",
+    "major": "Khoa học dữ liệu",
+    "format": "Tài liệu tham khảo",
+    "source": "scikit-learn Documentation",
+    "sourceUrl": "https://scikit-learn.org/stable/modules/grid_search.html",
+    "publisher": "scikit-learn Documentation",
+    "language": "en",
+    "sourceCheckedAt": "2026-12-10",
+    "summary": "Tìm bộ tham số mô hình thông qua thực nghiệm.",
+    "purpose": "Dùng grid search cùng cross-validation.",
+    "usage": "Mở học liệu gốc, thực hành ví dụ liên quan đến chủ đề, sau đó ghi lại kết quả và câu hỏi vào nhật ký.",
+    "objectives": [
+      "Dùng grid search cùng cross-validation."
+    ],
+    "prerequisites": [
+      "Python, NumPy, pandas và xác suất thống kê cơ bản."
+    ],
+    "duration": "",
+    "learningOrder": 14
+  }
+]

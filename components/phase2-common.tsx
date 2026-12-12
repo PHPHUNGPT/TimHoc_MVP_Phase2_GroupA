@@ -1,0 +1,44 @@
+'use client'
+import Link from 'next/link'
+import {useEffect,useState,useCallback,type ReactNode,type FormEvent} from 'react'
+export type DocStatus='pending'|'approved'|'rejected'
+export type Review={id:string;name:string;cohort:string;rating:number;comment:string;isSample:boolean;createdAt:string}
+export type Doc={id:string;title:string;courseCode:string;courseName:string;major:string;format:string;source:string;sourceUrl:string|null;publisher:string|null;language:string|null;sourceCheckedAt:string|null;summary:string;purpose:string;usage:string;objectives:string[];prerequisites:string[];duration:string;sampleMatch:number|null;isSample:boolean;fileName:string;fileSize:number;status:DocStatus;createdAt:string;decidedAt:string|null;decisionNote:string|null;suitability:number|null;learningOrder:number|null;rating:number|null;reviewCount:number;sampleRating:number|null;reviews?:Review[];feedback?:{rating:number;comment:string;createdAt:string}[]}
+export type Course={code:string;name:string}
+export type Options={majors:string[];formats:string[];courses:Course[]}
+export type Journal={id:string;keyword:string;documentId:string|null;documentTitle:string;learned:string;fit:string;reason:string;note:string;createdAt:string;updatedAt:string}
+export type Submission=Pick<Doc,'id'|'title'|'courseCode'|'status'|'createdAt'|'decidedAt'|'decisionNote'>
+export type Tracked=Submission & Pick<Doc,'courseName'|'major'|'format'|'source'|'summary'|'suitability'>
+export const states:Record<DocStatus,string>={pending:'Chờ duyệt',approved:'Đã duyệt',rejected:'Từ chối'}
+export const fits:Record<string,string>={'phu-hop':'Phù hợp','khong-phu-hop':'Không phù hợp','chua-ro':'Chưa xác định'}
+export const enc=encodeURIComponent
+export const searchURL=(q:string)=>'/search?'+new URLSearchParams({q}).toString()
+export function withQuery(path:string,params:Record<string,string|number|undefined>){const q=new URLSearchParams();for(const [key,value] of Object.entries(params)){if(value!==undefined&&value!=='')q.set(key,String(value))}return path+(q.size?'?'+q.toString():'')}
+export function safeSearchReturn(value:string|undefined,fallback='/search'){try{const u=new URL(value||fallback,'http://timhoc.local');if(u.origin!=='http://timhoc.local'||u.pathname!=='/search')return fallback;const params:Record<string,string>={};for(const k of ['q','major','format','content','page']){const v=u.searchParams.get(k);if(v!==null)params[k]=v}return withQuery('/search',params)}catch{return fallback}}
+export function safeJournalReturn(value:string|undefined){try{const u=new URL(value||'/journal','http://timhoc.local');if(u.origin!=='http://timhoc.local'||!/^\/(search|journal|roadmap|documents\/[a-zA-Z0-9-]+)$/.test(u.pathname))return '/journal';return u.pathname+u.search}catch{return '/journal'}}
+export function date(s:string|null|undefined){return s?new Date(s).toLocaleString('vi-VN'):'—'}
+export function fileSize(n:number){return n>=1048576?`${(n/1048576).toFixed(1)} MB`:`${Math.max(1,Math.ceil(n/1024))} KB`}
+export async function api<T>(path:string,options:RequestInit={}):Promise<T>{
+  let res:Response;try{res=await fetch(path,{cache:'no-store',...options})}catch(e){if(e instanceof Error&&e.name==='AbortError')throw e;throw new Error('Không kết nối được máy chủ. Vui lòng thử lại.')}
+  let b;try{b=await res.json()}catch{throw new Error('Máy chủ trả dữ liệu không hợp lệ.')}
+  if(!res.ok||!b.ok){if(res.status===401&&!path.startsWith('/api/auth/'))window.dispatchEvent(new Event('timhoc:auth-expired'));const e=Object.assign(new Error(b.error?.message||'Yêu cầu thất bại.'),{status:res.status});throw e}return b.data as T
+}
+export function json(method:string,data:unknown):RequestInit{return {method,headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}}
+export function values(f:HTMLFormElement){return Object.fromEntries(new FormData(f))}
+export function useResource<T>(path:string|null){const [data,setData]=useState<T|null>(null),[error,setError]=useState(''),[loading,setLoading]=useState(!!path),[revision,setRevision]=useState(0);const reload=useCallback(()=>setRevision(n=>n+1),[]);useEffect(()=>{if(!path){setLoading(false);setData(null);setError('');return}const controller=new AbortController();let active=true;setLoading(true);setError('');setData(null);api<T>(path,{signal:controller.signal}).then(v=>{if(active)setData(v)}).catch(e=>{if(active)setError(e.message)}).finally(()=>{if(active)setLoading(false)});return()=>{active=false;controller.abort()}},[path,revision]);return {data,error,loading,reload}}
+export function useAction(){const [busy,setBusy]=useState(false),[error,setError]=useState(''),[message,setMessage]=useState('');async function run(fn:()=>Promise<void>){if(busy)return;setBusy(true);setError('');setMessage('');try{await fn()}catch(e){setError(e instanceof Error?e.message:'Đã xảy ra lỗi.')}finally{setBusy(false)}}function submit(fn:(form:HTMLFormElement,e:FormEvent<HTMLFormElement>)=>Promise<void>){return (e:FormEvent<HTMLFormElement>)=>{e.preventDefault();const f=e.currentTarget;void run(()=>fn(f,e))}}return{busy,error,message,setMessage,run,submit}}
+export function Notice({children,kind=''}:{children:ReactNode;kind?:string}){return <div className={'notice '+kind} role={kind==='error'?'alert':'status'}>{children}</div>}
+export function ActionMessage({action}:{action:ReturnType<typeof useAction>}){return <>{action.error&&<Notice kind="error">{action.error}</Notice>}{action.message&&<Notice>{action.message}</Notice>}</>}
+export function Load(){return <div className="loading" role="status"><span className="spinner"/>Đang tải dữ liệu…</div>}
+export function ErrorBox({error,retry}:{error:string;retry?:()=>void}){return <div className="empty"><h3>Không thể tải dữ liệu</h3><p>{error}</p>{retry&&<button className="btn secondary" onClick={retry}>Thử lại</button>} <Link className="btn secondary" href="/">Trang chủ</Link></div>}
+export function Empty({title,children}:{title:string;children?:ReactNode}){return <div className="empty"><h3>{title}</h3><div className="mt">{children}</div></div>}
+export function Pill({children,kind=''}:{children:ReactNode;kind?:string}){return <span className={'pill '+kind}>{children}</span>}
+export function Status({value}:{value:DocStatus}){return <Pill kind={value}>{states[value]}</Pill>}
+export function BtnLink({href,children,kind='secondary'}:{href:string;children:ReactNode;kind?:string}){return <Link className={'btn '+kind} href={href}>{children}</Link>}
+export function Banner({eyebrow,title,description,back,actions}:{eyebrow:string;title:string;description:string;back?:{href:string;label:string};actions?:ReactNode}){return <section className="page-banner"><div className="wrap">{back&&<Link className="breadcrumb" href={back.href}>← {back.label}</Link>}<div className="page-head"><div><p className="eyebrow">{eyebrow}</p><h1>{title}</h1><p className="lead">{description}</p></div>{actions&&<div className="row">{actions}</div>}</div></div></section>}
+export function Field({label,required,full,help,children}:{label:string;required?:boolean;full?:boolean;help?:string;children:ReactNode}){return <label className={'field '+(full?'full':'')}><span>{label}{required&&<span className="required"> *</span>}</span>{children}{help&&<small>{help}</small>}</label>}
+export function Select({name,options,initial='',placeholder='Chọn',required=false}:{name:string;options:(string|{value:string;label:string})[];initial?:string;placeholder?:string|null;required?:boolean}){return <select name={name} defaultValue={initial} required={required}>{placeholder!==null&&<option value="">{placeholder}</option>}{options.map(o=>typeof o==='string'?<option key={o} value={o}>{o}</option>:<option key={o.value} value={o.value}>{o.label}</option>)}</select>}
+export function Rating({doc}:{doc:Doc}){return <span className="rating">{doc.rating!==null?`★ ${doc.rating} (${doc.reviewCount} đánh giá)`:'Chưa có đánh giá'}</span>}
+export function DocumentCard({doc:d,returnTo}:{doc:Doc;returnTo?:string}){return <article className="card"><div className="tags"><Pill kind="blue">{d.format}</Pill>{d.sourceUrl?<Pill kind="approved">Nguồn công khai</Pill>:<Status value={d.status}/>}</div><p className="course-line">{d.courseCode} · {d.courseName}</p><h3>{d.title}</h3><p className="summary">{d.summary||'Chưa có tóm tắt.'}</p><div className="meta"><Rating doc={d}/><span>{d.publisher||d.major}</span></div><BtnLink kind="dark" href={withQuery('/documents/'+enc(d.id),{from:returnTo})}>Xem chi tiết →</BtnLink></article>}
+export function DocGrid({docs,returnTo}:{docs:Doc[];returnTo?:string}){return <div className="grid">{docs.map(d=><DocumentCard key={d.id} doc={d} returnTo={returnTo}/>)}</div>}
+export function Info({label,children}:{label:string;children:ReactNode}){return <div className="fact"><span>{label}</span><p>{children||'Chưa có thông tin.'}</p></div>}

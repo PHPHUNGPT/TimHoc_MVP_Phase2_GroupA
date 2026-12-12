@@ -1,0 +1,8 @@
+"use client";
+import Link from 'next/link'
+import {usePathname} from 'next/navigation'
+import {BookOpen} from 'lucide-react'
+import {useAuth,SignOut} from './auth'
+const links=[['/','Trang chủ'],['/search','Tìm tài liệu'],['/journal','Nhật ký']];
+export function SiteHeader(){const pathname=usePathname(),auth=useAuth();const prefix=(pathname.startsWith('/documents/')||pathname==='/roadmap')?'/search':pathname.startsWith('/journal/')?'/journal':pathname;return <header className="site-header"><div className="nav-wrap"><Link href="/" className="brand"><span className="brand-icon"><BookOpen aria-hidden="true"/></span><span><strong>Tìm Học</strong><small>Tìm đúng hướng · Học vững vàng</small></span></Link><nav aria-label="Điều hướng chính">{links.map(([href,label])=><Link key={href} href={href} aria-current={prefix===href?'page':undefined} className={prefix===href?'active':''}>{label}</Link>)}{auth.user&&<Link href="/upload">Đóng góp</Link>}{auth.user?.role==='admin'&&<Link href="/admin">Admin</Link>}</nav><div className="auth-nav">{auth.loading?<small>Đang tải…</small>:auth.user?<><Link href="/account" className="account-link">{auth.user.name}</Link><SignOut/></>:<><Link href="/login" className="btn secondary sm">Đăng nhập</Link><Link href="/register" className="btn sm">Đăng ký</Link></>}</div></div></header>}
+export function SiteFooter(){return <footer className="site-footer"><div className="footer-inner"><div><strong>Tìm Học</strong><p>Mỗi lần tìm kiếm đều là một bước tiến trên hành trình học tập.</p></div><div className="footer-tag"><span>MVP PHASE 2</span>Group A · 犬たち</div></div></footer>}

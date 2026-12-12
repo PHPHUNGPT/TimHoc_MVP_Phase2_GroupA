@@ -1,0 +1,1 @@
+25 TS/TSX source files: 0 transpile syntax errors. All server/tests .mjs passed node --check. Full tsc and Next.js build not run (dependencies unavailable).
